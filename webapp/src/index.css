@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Prompt:wght@300;400;500;600;700;800&family=Sarabun:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', 'Prompt', 'Sarabun', ui-sans-serif, system-ui, sans-serif;
+  --color-lovable-cream: #f7f4ed;
+  --color-lovable-charcoal: #1c1c1c;
+  --color-lovable-offwhite: #fcfbf8;
+  --color-lovable-border: #eceae4;
+  --color-lovable-muted: #5f5f5d;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-lovable-cream);
+  color: var(--color-lovable-charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Inset shadow utility */
+.shadow-lovable-inset {
+  box-shadow: rgba(255,255,255,0.2) 0px 0.5px 0px 0px inset, rgba(0,0,0,0.2) 0px 0px 0px 0.5px inset, rgba(0,0,0,0.05) 0px 1px 2px 0px;
+}
+
+/* Custom scrollbar styling for Lovable */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f7f4ed;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #eceae4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(28, 28, 28, 0.4);
+}
+
+/* Custom styles for code markdown parser in Lovable theme */
+.prose pre {
+  background-color: #1c1c1c !important;
+  border: 1px solid rgba(28, 28, 28, 0.4);
+  border-radius: 8px;
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+.prose code {
+  color: #ea580c; /* warm accent for code */
+  font-size: 0.9em;
+}
+
+.prose h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: #1c1c1c;
+  border-bottom: 1px solid #eceae4;
+  padding-bottom: 0.4rem;
+  letter-spacing: -0.9px;
+}
+
+.prose h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-top: 1.2rem;
+  margin-bottom: 0.6rem;
+  color: rgba(28,28,28,0.83);
+  letter-spacing: -0.5px;
+}
+
+.prose p {
+  margin-bottom: 0.8rem;
+  line-height: 1.65;
+  color: rgba(28,28,28,0.82);
+}
+
+.prose ul, .prose ol {
+  margin-left: 1.5rem;
+  margin-bottom: 0.8rem;
+  list-style-type: disc;
+}
+
+.prose li {
+  margin-bottom: 0.3rem;
+  color: rgba(28,28,28,0.82);
+}
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+.prose th, .prose td {
+  border: 1px solid #eceae4;
+  padding: 0.6rem;
+  text-align: left;
+}
+
+.prose th {
+  background-color: rgba(28, 28, 28, 0.04);
+}
